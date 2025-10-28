@@ -55,3 +55,10 @@ target/
 .env
 .env.local
 .env.*.local
+
+# Spring Boot 설정 파일 무시
+src/main/resources/application.properties
+src/main/resources/application-prod.properties
+
+src/main/resources/application-prod.properties.template
+src/main/resources/application.properties.template
